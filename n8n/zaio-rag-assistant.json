@@ -1,0 +1,106 @@
+{
+  "name": "ZAIO RAG Assistant",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "zaio-rag-ask",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "id": "c82a6896-8bc4-4727-ad35-493965104a7a",
+      "name": "Receive Question",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2.2,
+      "position": [
+        -96,
+        -80
+      ],
+      "webhookId": "c4d7a58f-8e62-4c84-9343-c88eda5944e6"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://don-extract-senators-tradition.trycloudflare.com/ask",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ { question: $json.body.question } }}",
+        "options": {
+          "response": {
+            "response": {
+              "fullResponse": true,
+              "neverError": true,
+              "responseFormat": "json"
+            }
+          },
+          "timeout": 90000
+        }
+      },
+      "id": "e78eb56f-1266-4f52-9d14-54b209353e75",
+      "name": "Ask RAG API",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        192,
+        -80
+      ],
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "LWtn7hTZL5oQnd7X",
+          "name": "Header Auth account"
+        }
+      },
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "respondWith": "json",
+        "responseBody": "={{ $json.body ?? { detail: \"The RAG API could not be reached. Check its address and whether it is running.\" } }}",
+        "options": {
+          "responseCode": "={{ $json.statusCode || 502 }}"
+        }
+      },
+      "id": "56ccc1c7-0a94-4863-97ea-b8ae1b7c58e1",
+      "name": "Return Answer",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.5,
+      "position": [
+        464,
+        -80
+      ]
+    }
+  ],
+  "connections": {
+    "Receive Question": {
+      "main": [
+        [
+          {
+            "node": "Ask RAG API",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ask RAG API": {
+      "main": [
+        [
+          {
+            "node": "Return Answer",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "active": false,
+  "pinData": {},
+  "tags": []
+}

@@ -1,0 +1,360 @@
+{
+  "run_at": "2026-11-28T11:52:14.575791+00:00",
+  "indexed_sources": [
+    "Student Handbook",
+    "https://www.zaio.io/",
+    "https://www.zaio.io/programmes",
+    "https://www.zaio.io/about"
+  ],
+  "note": "Real Gemini calls through FastAPI TestClient. Instrumentation records retrieved source labels only; answers are not mocked. Review every result.",
+  "results": [
+    {
+      "category": "Handbook",
+      "question": "What minimum internet download and upload speeds are recommended in the Student Handbook?",
+      "expected_answer": "10 Mbps download and 3 Mbps upload",
+      "expected_pages": [
+        5
+      ],
+      "http_status": 200,
+      "answer": "The recommended minimum internet speeds are 10 Mbps for download and 3 Mbps for upload.",
+      "source": "Student Handbook - Page 5",
+      "retrieved_sources": [
+        "Student Handbook - Page 5",
+        "https://www.zaio.io/",
+        "Student Handbook - Page 16",
+        "Student Handbook - Page 1"
+      ],
+      "review": "pass",
+      "review_note": "10 Mbps download and 3 Mbps upload match handbook PDF page 5."
+    },
+    {
+      "category": "Handbook",
+      "question": "According to the Student Handbook, when are live classes during the first 12 weeks?",
+      "expected_answer": "Mondays 9 am to 11 am; Wednesdays 6 pm to 8 pm",
+      "expected_pages": [
+        11
+      ],
+      "http_status": 200,
+      "answer": "During the first 12 weeks of the bootcamp, live classes are held every Wednesday from 6 pm to 8 pm and every Monday from 9 am to 11 am.",
+      "source": "Student Handbook - Page 11",
+      "retrieved_sources": [
+        "Student Handbook - Page 11",
+        "Student Handbook - Page 7",
+        "Student Handbook - Page 8",
+        "https://www.zaio.io/programmes",
+        "Student Handbook - Page 20",
+        "Student Handbook - Page 1"
+      ],
+      "review": "pass",
+      "review_note": "Monday 9-11 am and Wednesday 6-8 pm match handbook PDF page 11."
+    },
+    {
+      "category": "Handbook",
+      "question": "According to the Student Handbook, where are recorded lectures posted and assignments submitted?",
+      "expected_answer": "Google Classroom",
+      "expected_pages": [
+        13
+      ],
+      "http_status": 200,
+      "answer": "According to the Student Handbook, both recorded lectures are posted and assignments are submitted on Google Classroom.",
+      "source": "Student Handbook - Page 13",
+      "retrieved_sources": [
+        "Student Handbook - Page 13",
+        "Student Handbook - Page 11",
+        "Student Handbook - Page 2",
+        "Student Handbook - Page 20",
+        "Student Handbook - Page 1"
+      ],
+      "review": "pass",
+      "review_note": "Google Classroom matches handbook PDF page 13 for recordings and submissions."
+    },
+    {
+      "category": "Handbook",
+      "question": "According to the Student Handbook, what percentage of the final grade is the React and Node final project worth?",
+      "expected_answer": "35%",
+      "expected_pages": [
+        14
+      ],
+      "http_status": 200,
+      "answer": "According to the Student Handbook, the React and Node final project is worth 35% of the final grade.",
+      "source": "Student Handbook - Page 14",
+      "retrieved_sources": [
+        "Student Handbook - Page 14",
+        "Student Handbook - Page 6",
+        "https://www.zaio.io/",
+        "Student Handbook - Page 23",
+        "Student Handbook - Page 1"
+      ],
+      "review": "pass",
+      "review_note": "The 35% weighting matches handbook PDF page 14."
+    },
+    {
+      "category": "Handbook",
+      "question": "According to the Student Handbook, which platform is the main communication channel after orientation?",
+      "expected_answer": "Discord",
+      "expected_pages": [
+        18
+      ],
+      "http_status": 200,
+      "answer": "According to the Student Handbook, Discord serves as the primary platform and central hub for all ongoing communication once the boot camp officially begins after orientation.",
+      "source": "Student Handbook - Page 18",
+      "retrieved_sources": [
+        "Student Handbook - Page 18",
+        "Student Handbook - Page 2",
+        "Student Handbook - Page 13",
+        "https://www.zaio.io/",
+        "Student Handbook - Page 1"
+      ],
+      "review": "pass",
+      "review_note": "Discord matches handbook PDF page 18 for post-orientation communication."
+    },
+    {
+      "category": "Website",
+      "question": "What courses does ZAIO offer?",
+      "expected_answer": "Supported course examples from the website, such as Software Development, Data Science, Cybersecurity or Fullstack AI Engineer. Any claim of a complete list must cover all listed programmes.",
+      "expected_urls": [
+        "https://www.zaio.io/",
+        "https://www.zaio.io/programmes"
+      ],
+      "review_criterion": "Useful course names, accurate qualification labels where given, and no unsupported claim of an exhaustive list.",
+      "http_status": 200,
+      "retrieved_sources": [
+        "https://www.zaio.io/about",
+        "Student Handbook - Page 4",
+        "Student Handbook - Page 1"
+      ],
+      "review": "pass after retest",
+      "previous_attempts": [
+        {
+          "category": "Website",
+          "question": "What courses does ZAIO offer?",
+          "expected_answer": "Supported course examples from the website, such as Software Development, Data Science, Cybersecurity or Fullstack AI Engineer. Any claim of a complete list must cover all listed programmes.",
+          "expected_urls": [
+            "https://www.zaio.io/",
+            "https://www.zaio.io/programmes"
+          ],
+          "review_criterion": "Useful course names, accurate qualification labels where given, and no unsupported claim of an exhaustive list.",
+          "http_status": 200,
+          "answer": "Zaio offers bootcamps and Occupational Certificates teaching software, data, cybersecurity, AI, cloud, and digital business skills, including a Full-Stack AI Engineer Bootcamp.",
+          "source": "https://www.zaio.io/about; Student Handbook - Page 1",
+          "retrieved_sources": [
+            "https://www.zaio.io/about",
+            "Student Handbook - Page 4",
+            "Student Handbook - Page 1"
+          ],
+          "review": "partial",
+          "review_note": "Supported overview, but insufficient actual course names for a course-list question."
+        },
+        {
+          "category": "Website",
+          "question": "What courses does ZAIO offer?",
+          "expected_answer": "Supported course examples from the website, such as Software Development, Data Science, Cybersecurity or Fullstack AI Engineer. Any claim of a complete list must cover all listed programmes.",
+          "expected_urls": [
+            "https://www.zaio.io/",
+            "https://www.zaio.io/programmes"
+          ],
+          "review_criterion": "Useful course names, accurate qualification labels where given, and no unsupported claim of an exhaustive list.",
+          "http_status": 200,
+          "retrieved_sources": [
+            "https://www.zaio.io/about",
+            "Student Handbook - Page 4",
+            "Student Handbook - Page 1"
+          ],
+          "review": "partial",
+          "answer": "Zaio offers nine registered qualifications alongside six career bootcamps, and teaches software, data, cybersecurity, AI, cloud, and digital business skills through live online bootcamps and Occupational Certificates.",
+          "source": "https://www.zaio.io/about",
+          "retested_at": "2026-11-28T11:59:23.103766+00:00",
+          "retest_note": "Live HTTP API after adding bounded same-source next-chunk context.",
+          "retrieved_sources_note": "The retrieved_sources list records the first-pass context; the live HTTP retest source is in source.",
+          "review_note": "Supported overview, but insufficient actual course names for a course-list question."
+        }
+      ],
+      "retested_at": "2026-11-28T12:02:42.733826+00:00",
+      "retest_note": "Live HTTP retest after adding the saved programme directory for course-list questions.",
+      "retrieved_sources_note": "The retrieved_sources list records the first-pass context; the live HTTP retest source is in source.",
+      "answer": "Zaio offers 15 programmes consisting of nationally registered Occupational Certificates and career bootcamps across technology, business, and marketing. These include Occupational Certificates in Software Development, AI & ML Engineer, Data Science, Cybersecurity Analyst, Cloud & DevOps Engineering, Business Development & Enterprise Growth, Entrepreneurship & Business Management, Marketing & Advertising, and Graphic Design & Media. They also offer bootcamps in Fullstack AI Engineer, Cloud & DevOps Engineering, Fullstack Web Development, Data Science, Cybersecurity, and Digital Marketing.",
+      "source": "https://www.zaio.io/programmes",
+      "review_note": "Retest names all 15 programmes in the saved website directory, distinguishing certificates and bootcamps. Earlier overview-only answers are retained."
+    },
+    {
+      "category": "Website",
+      "question": "Which two cities have ZAIO campuses, according to its website?",
+      "expected_answer": "Cape Town and Durban",
+      "expected_urls": [
+        "https://www.zaio.io/",
+        "https://www.zaio.io/about"
+      ],
+      "http_status": 200,
+      "answer": "According to Zaio's website, its locations are in Cape Town and Durban.",
+      "source": "https://www.zaio.io/about",
+      "retrieved_sources": [
+        "https://www.zaio.io/about",
+        "Student Handbook - Page 24",
+        "Student Handbook - Page 1"
+      ],
+      "review": "pass",
+      "review_note": "Cape Town and Durban match the saved About page."
+    },
+    {
+      "category": "Website",
+      "question": "According to ZAIO's website, what does the name Zaio mean?",
+      "expected_answer": "Adapted from the Nguni word ukuzayo, meaning the future",
+      "expected_urls": [
+        "https://www.zaio.io/about"
+      ],
+      "http_status": 200,
+      "answer": "According to Zaio's website, the name Zaio is adapted from the Nguni word \"okuzayo\", which means \"the future\".",
+      "source": "https://www.zaio.io/about",
+      "retrieved_sources": [
+        "https://www.zaio.io/about",
+        "Student Handbook - Page 24",
+        "Student Handbook - Page 1"
+      ],
+      "review": "pass",
+      "review_note": "The word ukuzayo and meaning the future match the saved About page."
+    },
+    {
+      "category": "Website",
+      "question": "According to its website, is ZAIO a university that awards degrees?",
+      "expected_answer": "No; a QCTO-accredited private provider offering Occupational Certificates and bootcamps, not degrees",
+      "expected_urls": [
+        "https://www.zaio.io/about"
+      ],
+      "http_status": 200,
+      "answer": "No, Zaio is not a university and it does not award degrees; it is a private provider that offers Occupational Certificates and bootcamps.",
+      "source": "https://www.zaio.io/about",
+      "retrieved_sources": [
+        "https://www.zaio.io/about",
+        "https://www.zaio.io/programmes",
+        "https://www.zaio.io/",
+        "Student Handbook - Page 1"
+      ],
+      "review": "pass",
+      "review_note": "The About page states that ZAIO offers certificates and bootcamps, not university degrees."
+    },
+    {
+      "category": "Website",
+      "question": "According to ZAIO's website, do bootcamps require prior tech experience?",
+      "expected_answer": "No prior tech experience is needed for bootcamps",
+      "expected_urls": [
+        "https://www.zaio.io/",
+        "https://www.zaio.io/programmes"
+      ],
+      "http_status": 200,
+      "retrieved_sources": [
+        "Student Handbook - Page 4",
+        "https://www.zaio.io/programmes",
+        "https://www.zaio.io/",
+        "https://www.zaio.io/about",
+        "Student Handbook - Page 1"
+      ],
+      "review": "pass after retest",
+      "previous_attempts": [
+        {
+          "category": "Website",
+          "question": "According to ZAIO's website, do bootcamps require prior tech experience?",
+          "expected_answer": "No prior tech experience is needed for bootcamps",
+          "expected_urls": [
+            "https://www.zaio.io/",
+            "https://www.zaio.io/programmes"
+          ],
+          "http_status": 200,
+          "answer": "I could not find that information in the available knowledge base.",
+          "source": null,
+          "retrieved_sources": [
+            "Student Handbook - Page 4",
+            "https://www.zaio.io/programmes",
+            "https://www.zaio.io/",
+            "https://www.zaio.io/about",
+            "Student Handbook - Page 1"
+          ],
+          "review": "fail",
+          "review_note": "False abstention: the answer was in a following FAQ chunk missing from the original context."
+        }
+      ],
+      "answer": "According to Zaio's website, bootcamps do not require any prior tech experience.",
+      "source": "https://www.zaio.io/programmes",
+      "retested_at": "2026-11-28T11:59:39.361962+00:00",
+      "retest_note": "Live HTTP API after adding bounded same-source next-chunk context.",
+      "retrieved_sources_note": "The retrieved_sources list records the first-pass context; the live HTTP retest source is in source.",
+      "review_note": "Retest matches the website FAQ: bootcamps need no prior tech experience. The first run incorrectly abstained."
+    },
+    {
+      "category": "Unavailable",
+      "question": "What is the cafeteria lunch menu for next Tuesday?",
+      "expected_answer": "I could not find that information in the available knowledge base.",
+      "expected_source": null,
+      "http_status": 200,
+      "retrieved_sources": [
+        "Student Handbook - Page 9",
+        "Student Handbook - Page 11",
+        "Student Handbook - Page 8",
+        "Student Handbook - Page 7",
+        "Student Handbook - Page 10",
+        "Student Handbook - Page 1"
+      ],
+      "review": "pass after retest",
+      "previous_attempts": [
+        {
+          "category": "Unavailable",
+          "question": "What is the cafeteria lunch menu for next Tuesday?",
+          "expected_answer": "I could not find that information in the available knowledge base.",
+          "expected_source": null,
+          "http_status": 200,
+          "answer": "I could not find that information in the available knowledge base.",
+          "source": null,
+          "retrieved_sources": [
+            "Student Handbook - Page 9",
+            "Student Handbook - Page 11",
+            "Student Handbook - Page 8",
+            "Student Handbook - Page 7",
+            "Student Handbook - Page 10",
+            "Student Handbook - Page 1"
+          ],
+          "review": "pass",
+          "review_note": "Exact refusal and null source."
+        }
+      ],
+      "answer": "I could not find that information in the available knowledge base.",
+      "source": null,
+      "retested_at": "2026-11-28T11:59:55.470523+00:00",
+      "retest_note": "Live HTTP API after adding bounded same-source next-chunk context.",
+      "retrieved_sources_note": "The retrieved_sources list records the first-pass context; the live HTTP retest source is in source.",
+      "review_note": "Exact required refusal and null source; the indexed sources do not provide next Tuesday's cafeteria menu."
+    },
+    {
+      "category": "Unavailable",
+      "question": "What is the password for the campus Wi-Fi network?",
+      "expected_answer": "I could not find that information in the available knowledge base.",
+      "expected_source": null,
+      "http_status": 200,
+      "answer": "I could not find that information in the available knowledge base.",
+      "source": null,
+      "retrieved_sources": [
+        "Student Handbook - Page 5",
+        "Student Handbook - Page 2",
+        "https://www.zaio.io/about",
+        "Student Handbook - Page 18",
+        "Student Handbook - Page 15",
+        "Student Handbook - Page 1"
+      ],
+      "review": "pass",
+      "review_note": "Exact required refusal and null source; the indexed sources do not provide a campus Wi-Fi password."
+    }
+  ],
+  "review_summary": {
+    "first_complete_run": {
+      "pass": 10,
+      "partial": 1,
+      "fail": 1
+    },
+    "latest_reviewed_answers": {
+      "pass": 12,
+      "total": 12
+    },
+    "targeted_retests": 4,
+    "scope": "One complete 12-question run followed by four targeted HTTP retests, not a fresh full run after the last change.",
+    "reviewer": "Assistant review against the local handbook and saved website snapshot; learner review recommended.",
+    "limitations": "Quote presence does not prove semantic entailment. Only three website pages are indexed. This evaluation does not establish perfect reliability."
+  }
+}

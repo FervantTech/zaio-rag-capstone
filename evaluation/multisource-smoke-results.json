@@ -1,0 +1,42 @@
+{
+  "run_at": "2026-11-28T10:40:13.019994+00:00",
+  "note": "Real POST /ask requests with Gemini; review answers against source evidence.",
+  "results": [
+    {
+      "category": "Handbook",
+      "question": "What is the minimum internet speed requirement?",
+      "expected": "10 Mbps download and 3 Mbps upload",
+      "expected_source": "Student Handbook - Page 5",
+      "http_status": 200,
+      "response": {
+        "answer": "The recommended minimum internet speeds are 10 Mbps for download and 3 Mbps for upload.",
+        "source": "Student Handbook - Page 5"
+      },
+      "review": "pending"
+    },
+    {
+      "category": "Website",
+      "question": "Which two cities have ZAIO campuses, according to its website?",
+      "expected": "Cape Town and Durban",
+      "expected_source": "A supplied ZAIO website URL",
+      "http_status": 200,
+      "response": {
+        "answer": "According to its website, Zaio has campuses located in Cape Town and Durban.",
+        "source": "https://www.zaio.io/about"
+      },
+      "review": "pending"
+    },
+    {
+      "category": "Unavailable",
+      "question": "What is the cafeteria lunch menu for next Tuesday?",
+      "expected": "I could not find that information in the available knowledge base.",
+      "expected_source": null,
+      "http_status": 200,
+      "response": {
+        "answer": "I could not find that information in the available knowledge base.",
+        "source": null
+      },
+      "review": "pending"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "note": "Actual calls through n8n Cloud to the protected local RAG API.",
+  "results": [
+    {
+      "run_at": "2026-11-28T11:43:19.422709+00:00",
+      "mode": "n8n test webhook",
+      "question": "What is the minimum internet speed requirement?",
+      "http_status": 200,
+      "response": {
+        "answer": "The recommended minimum internet speeds are 10 Mbps for download and 3 Mbps for upload.",
+        "source": "Student Handbook - Page 5"
+      },
+      "expected_source": "Student Handbook - Page 5",
+      "review": "pass",
+      "category": "Handbook",
+      "review_note": "Checked speed values against PDF page 5."
+    },
+    {
+      "run_at": "2026-11-28T11:44:25.746858+00:00",
+      "mode": "n8n test webhook",
+      "category": "Website",
+      "question": "Which two cities have ZAIO campuses, according to its website?",
+      "http_status": 200,
+      "response": {
+        "answer": "According to its website, ZAIO has locations in Cape Town and Durban.",
+        "source": "https://www.zaio.io/about"
+      },
+      "expected": "Cape Town and Durban; a ZAIO website URL",
+      "review": "pass",
+      "review_note": "Checked city names against the saved About page."
+    },
+    {
+      "run_at": "2026-11-28T11:45:00.204013+00:00",
+      "mode": "n8n test webhook",
+      "category": "Unavailable",
+      "question": "What is the cafeteria lunch menu for next Tuesday?",
+      "http_status": 200,
+      "response": {
+        "answer": "I could not find that information in the available knowledge base.",
+        "source": null
+      },
+      "expected": {
+        "answer": "I could not find that information in the available knowledge base.",
+        "source": null
+      },
+      "review": "pass",
+      "review_note": "Exact required refusal and null source returned."
+    }
+  ]
+}

@@ -1,5 +1,7 @@
 # ZAIO RAG Capstone
 
+Repository: https://github.com/FervantTech/zaio-rag-capstone
+
 A learner project that answers questions using the Student Handbook PDF and public
 ZAIO website pages. Python retrieves saved passages, Gemini writes an answer from
 those passages, and the API returns the answer with handbook pages or website URLs.
@@ -206,5 +208,4 @@ pending and will be done after the project review.
 
 Keep .env, .venv, model caches, generated database, outputs, and tunnel logs out of Git.
 Do not show credentials while recording. The temporary tunnel URL is not a permanent
-deployment and stops working when its process ends. No remote push, assignment upload,
-or publication of this repository is performed by these setup steps.
+deployment and stops working when its process ends. The source repository is public on GitHub. Assignment submission and the Loom recording remain separate steps.

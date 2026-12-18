@@ -202,8 +202,7 @@ not mathematically prove every generated claim follows from that quote. Review a
 especially broad lists, conflicting source facts, and content not crawled yet.
 
 Submit source code, requirements.txt, pyproject.toml, README, tests, reviewed results,
-and the n8n workflow export/instructions in the requested Git repository. Include the
-Loom demonstration: [Watch the recording](https://www.loom.com/share/39c25a656aef4c03aad703e7a0379a93).
+and the n8n workflow export/instructions in the requested Git repository. Submit the Loom demonstration link separately with the assignment.
 
 Keep .env, .venv, model caches, generated database, outputs, and tunnel logs out of Git.
 Do not show credentials while recording. The temporary tunnel URL is not a permanent

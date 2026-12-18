@@ -38,8 +38,5 @@ and the untouched first-pass report is saved in history/multisource-first-pass.j
 - Website expectations refer to data/website_pages.json and its saved fetch timestamp, not guaranteed future website content.
 - Handbook page numbers are physical PDF positions.
 
-The assistant checked these outcomes against source content. The learner should inspect them before submission.
 Only the homepage, programmes directory, and About page are indexed in this iteration. Other pages may contain answers the current index cannot find.
-Quote checking prevents fabricated source references but does not prove every statement follows from its quote. Neither this sample nor the unit tests guarantee a rubric mark.
-
-The Loom demonstration has not been prepared or recorded yet, at the learner's request.
+Quote checking prevents fabricated source references but does not prove every statement follows from its quote.

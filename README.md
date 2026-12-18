@@ -203,9 +203,8 @@ especially broad lists, conflicting source facts, and content not crawled yet.
 
 Submit source code, requirements.txt, pyproject.toml, README, tests, reviewed results,
 and the n8n workflow export/instructions in the requested Git repository. Include the
-required 5-10 minute Loom link after recording it. Loom preparation/recording is still
-pending and will be done after the project review.
+Loom demonstration: [Watch the recording](https://www.loom.com/share/39c25a656aef4c03aad703e7a0379a93).
 
 Keep .env, .venv, model caches, generated database, outputs, and tunnel logs out of Git.
 Do not show credentials while recording. The temporary tunnel URL is not a permanent
-deployment and stops working when its process ends. The source repository is public on GitHub. Assignment submission and the Loom recording remain separate steps.
+deployment and stops working when its process ends. The source repository is public on GitHub. Assignment submission is a separate step.
